@@ -677,26 +677,24 @@ h2 {
 /* Technical Skills Section */
 
 
-
 /* ===== Technical Skills ===== */
 
 .skills--section {
     width: 100%;
-    padding: 90px clamp(24px, 5.333vw, 100px) 100px;
+    padding: 65px clamp(24px, 5.333vw, 100px) 80px;
     background-color: #ffffff;
     box-sizing: border-box;
 }
 
 .skills--inner {
     width: 100%;
-    max-width: 1100px;
-    margin: 0 auto;
+    margin: 0;
 }
 
 /* Section header */
 
 .skills--header {
-    margin-bottom: 42px;
+    margin-bottom: 36px;
 }
 
 .skills--eyebrow {
@@ -747,10 +745,9 @@ h2 {
 .skills--section--container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 48px;
-    row-gap: 48px;
+    gap: 24px;
     width: 100%;
-    align-items: start;
+    align-items: stretch;
 }
 
 /* Cards */
@@ -758,9 +755,9 @@ h2 {
 .skills--group {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 18px;
     min-width: 0;
-    padding: 24px;
+    padding: 26px;
 
     background-color: #f8fafb;
     border: 1px solid #e1e7eb;
@@ -774,7 +771,7 @@ h2 {
 
     color: #19283c;
     font-family: "Roboto", Arial, sans-serif;
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 700;
     line-height: 1.4;
     border-bottom: 1px solid #dce4e9;
@@ -792,7 +789,7 @@ h2 {
 .skills--tag {
     display: inline-flex;
     align-items: center;
-    padding: 8px 12px;
+    padding: 9px 13px;
 
     background-color: #ffffff;
     border: 1px solid #dfe5ea;
@@ -800,7 +797,7 @@ h2 {
 
     color: #344054;
     font-family: "Roboto", Arial, sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 500;
     line-height: 1.4;
 }
@@ -813,12 +810,11 @@ h2 {
     }
 
     .skills--section--container {
-        column-gap: 24px;
-        row-gap: 24px;
+        gap: 20px;
     }
 
     .skills--group {
-        padding: 20px;
+        padding: 22px;
     }
 }
 
@@ -844,37 +840,21 @@ h2 {
 
     .skills--section--container {
         grid-template-columns: 1fr;
-        row-gap: 18px;
+        gap: 18px;
     }
 
     .skills--group {
         padding: 20px;
     }
 
-    .skills--tag {
-        font-size: 12px;
+    .skills--group--title {
+        font-size: 17px;
     }
-}
 
-/* Skills alignment with Hero */
-
-.skills--inner {
-    max-width: none;
-    margin: 0;
-}
-
-.skills--section {
-    padding-top: 65px;
-    padding-bottom: 80px;
-}
-
-.skills--header {
-    margin-bottom: 36px;
-}
-
-.skills--section--container {
-    column-gap: 32px;
-    row-gap: 32px;
+    .skills--tag {
+        font-size: 13px;
+        padding: 8px 11px;
+    }
 }
 
 /* ===== End Technical Skills ===== */
@@ -1238,6 +1218,12 @@ h2 {
     font-size: 12px;
     font-weight: 500;
     line-height: 1.4;
+}
+
+.portfolio--private-repo {
+    font-size: 14px;
+    font-weight: 10000;
+    color: #64748b;
 }
 
 /* Description */

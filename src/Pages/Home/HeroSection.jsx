@@ -1,4 +1,3 @@
-
 import CvButton from "./CvButton";
 import { Link } from "react-scroll";
 import { useEffect, useState } from "react";
@@ -6,10 +5,10 @@ import { useEffect, useState } from "react";
 const codeLines = [
     "// A little about me",
     "const ido = {",
-    '  education: "Computer Science",',
+    '  education: "B.Sc. Computer Science",',
     "  interests: [",
     '    "Software Development",',
-    '    "Systems & Technology",',
+    '    "Technical Troubleshooting",',
     '    "Problem Solving"',
     "  ],",
     "  enjoysCollaboration: true",
@@ -130,8 +129,6 @@ export default function HeroSection() {
                     <span aria-hidden="true">&lt;/&gt;</span>
                     PORTFOLIO / 2026
                 </span>
-
-
             </div>
 
             <div className="hero--modern--layout">
@@ -140,6 +137,7 @@ export default function HeroSection() {
                         <span className="hero--modern--status-dot" />
                         Open to opportunities
                     </span>
+
                     <p className="hero--modern--greeting">
                         <span aria-hidden="true">&gt; </span>
                         Hello, world! 👋
@@ -154,9 +152,15 @@ export default function HeroSection() {
                     </p>
 
                     <p className="hero--modern--description">
-                        I love technology, solving problems, and collaborating with others.
+                        Computer Science graduate with three years of experience in
+                        operational troubleshooting, incident management, and team
+                        supervision.
                         <br />
-                        I recently graduated with a degree in Computer Science, where I explored software development, web technologies, databases, and cybersecurity through hands-on projects.
+                        <br />
+                        I enjoy building software, understanding how systems work,
+                        and solving technical problems. My hands-on experience
+                        includes full-stack development, REST APIs, relational
+                        databases, and software testing.
                     </p>
 
                     <div className="hero--modern--actions">
@@ -177,9 +181,15 @@ export default function HeroSection() {
                     </div>
                 </div>
 
-                <div className="hero--modern--editor" aria-label="Code-themed introduction">
+                <div
+                    className="hero--modern--editor"
+                    aria-label="Code-themed introduction"
+                >
                     <div className="hero--modern--editor-header">
-                        <div className="hero--modern--window-dots" aria-hidden="true">
+                        <div
+                            className="hero--modern--window-dots"
+                            aria-hidden="true"
+                        >
                             <span />
                             <span />
                             <span />
@@ -187,9 +197,11 @@ export default function HeroSection() {
                         <span>about.js</span>
                         <span className="hero--modern--editor-language">JS</span>
                     </div>
+
                     <div className="hero--modern--editor-body">
                         <TypedCode />
                     </div>
+
                     <div className="hero--modern--editor-footer">
                         <span>JavaScript</span>
                         <span>UTF-8 · Ln 11</span>

@@ -1,29 +1,50 @@
-
 const skillGroups = [
     {
         title: "Programming Languages",
-        skills: ["Python", "JavaScript", "TypeScript", "C/C++", "Java"],
+        skills: [
+            "Python",
+            "JavaScript",
+            "TypeScript",
+            "C/C++",
+            "Java"
+        ]
     },
     {
         title: "Web & Backend Development",
-        skills: ["React", "Node.js", "Express", "FastAPI", "REST APIs"],
-    },
-    {
-        title: "Databases & Tools",
-        skills: ["PostgreSQL", "SQL", "MongoDB", "Git", "Postman"],
-    },
-    {
-        title: "Systems & Networking",
         skills: [
-            "HTTP/HTTPS",
+            "React",
+            "Node.js",
+            "Express",
+            "FastAPI",
+            "REST APIs",
+            "HTTP/HTTPS"
+        ]
+    },
+    {
+        title: "Databases & Technical Tools",
+        skills: [
+            "SQL",
+            "PostgreSQL",
+            "SQLite",
+            "Git",
+            "Postman",
+            "Swagger",
+            "PowerShell"
+        ]
+    },
+    {
+        title: "Systems, Testing & Troubleshooting",
+        skills: [
             "TCP/IP",
             "DNS",
+            "Debugging",
             "Troubleshooting",
-            "Incident Management",
-        ],
-    },
+            "Manual Testing",
+            "API Testing",
+            "Incident Management"
+        ]
+    }
 ];
-
 export default function MySkills() {
     return (
         <section className="skills--section" id="mySkills">
@@ -39,7 +60,9 @@ export default function MySkills() {
                     </h2>
 
                     <p className="skills--section--description">
-                        Technologies and tools I've recently worked with through academic and personal projects.
+                        Technical skills and tools I've developed through
+                        professional experience, academic studies, and
+                        personal projects.
                     </p>
                 </div>
 

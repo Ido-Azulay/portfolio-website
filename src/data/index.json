@@ -30,25 +30,28 @@
             "id": "1",
             "src": "./img/weddingSite.png",
             "title": "Wedding Website & RSVP System",
+            "type": "Personal Project",
             "status": "In Progress",
-            "technologies": "React · Python · FastAPI · PostgreSQL",
-            "description": "A full-stack wedding website featuring invitation-based guest management and RSVP functionality. Built with React, FastAPI, and PostgreSQL, using REST APIs for guest retrieval, response validation, and persistent data storage.",
-            "link": "https://github.com/Ido-Azulay/Wedding-Website"
+            "technologies": "React · TypeScript · Python · FastAPI · PostgreSQL · SQLAlchemy",
+            "description": "A bilingual full-stack wedding website featuring personalised invitations, token-based access, and an end-to-end RSVP workflow. Includes REST APIs, server-side validation, and relational database integration.",
+            "privateRepository": true
         },
         {
             "id": "2",
             "src": "./img/adBoard.png",
-            "title": "Second-Hand Marketplace",
-            "technologies": "Node.js · Express · Sequelize",
-            "description": "A multi-page marketplace application where users can publish and browse second-hand listings. Includes authentication, CRUD operations, and an admin dashboard for managing content.",
+            "title": "Classified Ads Platform",
+            "type": "Academic Project",
+            "technologies": "Node.js · Express · Sequelize · SQLite · EJS",
+            "description": "A full-stack web application featuring advertisement submission, session-based administrator authentication, CRUD operations, and an administrative approval workflow.",
             "link": "https://github.com/Ido-Azulay/MyAdBoard"
         },
         {
             "id": "3",
             "src": "./img/dbProject.png",
-            "title": "Big Data Processing & Analytics Pipeline",
+            "title": "Business Reviews Analytics",
+            "type": "Academic Project",
             "technologies": "Python · SQL · DuckDB · SQLite · Streamlit",
-            "description": "Built a Python data processing pipeline using DuckDB and SQL to transform large datasets into structured results stored in SQLite. Developed an interactive Streamlit dashboard with data visualizations to explore business performance, customer reviews, and trends.",
+            "description": "A Python and SQL data processing pipeline using DuckDB and SQLite to analyse business and customer review data. Includes an interactive Streamlit dashboard presenting analytical results and business trends.",
             "link": "https://github.com/Ido-Azulay/business-reviews-analytics"
         }
     ]

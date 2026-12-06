@@ -1,4 +1,3 @@
-
 export default function AboutMe() {
     return (
         <section id="AboutMe" className="about--section">
@@ -29,29 +28,36 @@ export default function AboutMe() {
                         </p>
 
                         <p>
-                            Before pursuing Computer Science, I spent
-                            several years working and travelling in Israel
-                            and abroad. I'm also a guitarist, and my varied
-                            background has shaped how I communicate, adapt,
-                            and approach problems from different perspectives.
+                            Alongside my degree, I gained three years of
+                            experience at CBRE in building operations,
+                            handling technical and operational incidents,
+                            coordinating with service teams, and supervising
+                            staff during shifts. This experience strengthened
+                            my ability to troubleshoot problems, manage
+                            priorities, and take responsibility.
                         </p>
 
                         <p>
-                            Alongside my degree, I worked in building
-                            operations, handling technical and operational
-                            issues, coordinating with teams, and staying
-                            calm under pressure. Balancing work and studies
-                            strengthened my ability to manage priorities
-                            and take responsibility.
+                            Through academic and personal projects, I've
+                            gained hands-on experience in full-stack
+                            development, REST APIs, relational databases,
+                            data processing, and software testing.
+                            I particularly enjoy understanding how systems
+                            work and identifying the root causes of problems.
                         </p>
 
                         <p>
-                            During my studies, I worked on projects
-                            involving web development, object-oriented
-                            programming, cybersecurity, and data.
-                            I particularly enjoy turning ideas into
-                            working applications and breaking down
-                            problems to understand their root causes.
+                            Outside of technology, I'm a guitarist and enjoy
+                            travelling. My varied background has shaped how
+                            I communicate, adapt, and approach challenges
+                            from different perspectives.
+                        </p>
+
+                        <p>
+                            I'm currently seeking my first opportunity in
+                            the software industry, where I can contribute,
+                            develop my technical skills, and take on
+                            meaningful challenges.
                         </p>
                     </div>
                 </div>
